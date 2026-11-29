@@ -1,9 +1,9 @@
 # MLB Umpire Scorecard Analysis 
 **Author:** Jack Joaquin, Bridgewater State University   
 
-This repository is a semester-long data mining project that evaluates MLB home-plate umpire performance using game-level data downloaded from [umpscorecards.us](https://umpscorecards.us/data/games). Home-plate umpires make roughly 150 balls-or-strike calls a game, and this project calculates the average for each umpire statistic, groups umpires into performance tiers, flags unusually poor games, investigates umpire output by team and stadium, and examines how umpire accuracy relates to how often calls are challenged under the 2026 automated ball-strike challenge system.
+This repository is a semester-long data mining project that evaluates MLB home-plate umpire performance using game-level data downloaded from [umpscorecards.us](https://umpscorecards.us/data/games). Home-plate umpires make roughly 150 balls-or-strikes calls a game, and this project calculates the average for each umpire statistic, groups umpires into performance tiers, flags unusually poor games, investigates umpire output by team and stadium, and examines how umpire accuracy relates to how often calls are challenged under the 2026 automated ball-strike challenge system.
 
-Each folder represents a different analysis I conducted on the dataset. 
+Each folder represents a different analysis I conducted on the dataset. I recommend visiting each folder in the order they appear below.
 
 ## Umpire Analysis  
 The `UmpireAnalysis` folder focuses on every umpire's calling quality, accuracy, and consistency relative to their calculated expectations during the 2018-2026 seasons. The following bullets are other mining questions that will be answered within this folder:
