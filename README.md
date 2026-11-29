@@ -26,6 +26,7 @@ The `ABSanalysis` folder will focus on just the 2026 season (the only season whe
 - Does ABS affect umpire calling quality?
 
 ## Data
+(20553 rows, 21 columns)  
 These are the columns of the dataset and their meanings: 
 | Column | Meaning |
 | :--- | :--- |
