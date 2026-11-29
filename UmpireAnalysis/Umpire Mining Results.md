@@ -16,5 +16,19 @@ https://en.wikipedia.org/wiki/Strike_zone
 In an average MLB game, there are about 150 pitches taken. In that case, the average MLB umpire throughout the 2018-2026 seasons will correctly call about 140 pitches in a game. 
 
 The `Expected Accuracy` measurement will vary depending on the level of difficulty of the taken pitches. For example, a fastball down the middle is much easier to call than a breaking ball that hits the corner of the zone. This shows how well the umpire did with the difficulty of pitches compared to what the average umpire of the prior season would call.
-<img width="1292" height="631" alt="image" src="https://github.com/user-attachments/assets/1d5cc28b-a354-4fea-9a7f-f4eb678e115f" />
+
+### Are umpires getting more accurate each season?
+The picture below shows the average accuracy and expected accuracy for an umpire through the 2018-2026 season:
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1d5cc28b-a354-4fea-9a7f-f4eb678e115f" />
+
+As you can see, umpires have been getting relatively better each year, and their expected accuracy has also increased. However, why did umpire accuracy take a huge fall from 2025 to 2026, but expected accuracy rose substantially? 
+
+This has to do with the complete rework of the strike zone prior to the 2026 MLB season, in which they introduced ABS (automated ball-strike system) to the league. Instead of the strike zone that was explained earlier, the new strike zone is as follows:  
+https://www.mlb.com/news/abs-challenge-system-mlb-2026
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/0dd154c6-41b2-41cc-9dd6-05cb3e3cf539" />
+
+- The width of the strike zone remains 17"
+- The height of the zone is now exactly 27% to 53.5% of the batter's height while they're in their stance
+- The length of the zone is now a 2D plane that sits in the middle of home plate (8.5" from front and back)
+
 
