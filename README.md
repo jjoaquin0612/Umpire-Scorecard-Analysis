@@ -11,7 +11,8 @@ The `UmpireAnalysis` folder focuses on every umpire's calling quality, accuracy,
 - Are umpires performing better in the Postseason?
 - Are umpires getting better each season?
 - Do umpires demonstrate bias towards home teams?
-- Has the expectation of correct calls for umpires gotten higher? (Is MLB expecting too much from their umpires?)  
+- Has the expectation of correct calls for umpires gotten higher? (Is MLB expecting too much from their umpires?)
+- Does ABS affect umpire calling quality?
 
 ## Stadium Analysis  
 The `StadiumAnalysis` folder focuses on every team/stadiums umpire quality during the 2018-2026 seasons and compares it to the rest of the league. The following bullets are some mining questions that will be answered:
@@ -24,7 +25,6 @@ The `ABSanalysis` folder will focus on just the 2026 season (the only season whe
 - Which umpires are challenged by ABS the most/least?
 - Which umpires are overturned the most/least?
 - Is there a relationship between an umpire's overall accuracy/consistency and how frequently their calls are overturned?
-- Does ABS affect umpire calling quality?
 
 ## Data
 (20553 rows, 21 columns)  
