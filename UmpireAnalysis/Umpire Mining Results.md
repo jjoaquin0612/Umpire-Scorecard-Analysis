@@ -99,6 +99,12 @@ It has been a quick overhaul of the strike zone, and not to mention that MLB jus
 [nytimes.com](https://www.nytimes.com/athletic/6328105/2025/05/01/mlb-umpire-strike-zone-buffer-zone-change/)  
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b25c37ff-bfcf-4316-90f9-56a9a5370f3c" />
 
-In order not to penalize umpires' accuracy on pitches very close to the edge of the strike zone, MLB invented a buffer zone. Any pitch that landed in the buffer zone wouldn't count toward the umpire's scorecard. Since this buffer zone has shrunk, along with the new and restrictive strike zone, players and fans have noticed how much the zone has condensed. 
+In order not to penalize umpires' accuracy on pitches very close to the edge of the strike zone, MLB invented a buffer zone. Any pitch that landed in the buffer zone wouldn't count toward the umpire's scorecard. Since this buffer zone has shrunk, along with the new and restrictive strike zone, correctly calling a ball or strike is getting exponentially harder.  
+
+So the dip in umpire accuracy is not from umpires getting worse; it is MLB rapidly changing rules, not letting umpires adjust, and creating a much more restrictive and different strike zone. To back up this statement, let's look at umpire consistency throughout the years.
+
+<img width="737" height="387" alt="image" src="https://github.com/user-attachments/assets/fe087a1a-e7d2-4248-bb84-fad90a550d58" />
+
+As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone.
 
 
