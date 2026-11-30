@@ -12,7 +12,7 @@ The length, width, and height of the strike zone have changed drastically over t
 [en.wikipedia.org](https://en.wikipedia.org/wiki/Strike_zone)  
 <img width="500" height="376" alt="image" src="https://github.com/user-attachments/assets/bc6e695d-788b-4f63-b9bc-114423b66f79" />
 
-## Accuracy and Expected Accuracy
+## Accuracy
 **Average Umpire Accuracy (2018-2026):** 93.6%  
 In an average MLB game, there are about 150 pitches taken. In that case, the average MLB umpire throughout the 2018-2026 seasons will correctly call about 140 pitches in a game. 
 
@@ -74,16 +74,16 @@ In an average MLB game, there are about 150 pitches taken. In that case, the ave
 | 2025 | Nick Mahrley | 97.85 |
 | 2026 | Dan Merzel | 97.39 |
 
-### Are umpires getting more accurate each season?
-The picture below shows the average accuracy and expected accuracy for an umpire through the 2018-2026 seasons: 
+## Are Umpires Getting Better?
+The line graph below shows the average accuracy and expected accuracy for an umpire through the 2018-2026 seasons: 
 
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/1d5cc28b-a354-4fea-9a7f-f4eb678e115f" />
 
-As you can see, umpires have been getting relatively better each year, and as a result, their expected accuracy has also increased. However, why did umpire accuracy take a huge fall from 2025 to 2026, but expected accuracy rose substantially? 
+As you can see, umpires have been getting relatively better each year, and as a result, their expected accuracy has also increased. According to the graph, umpires have  been somewhat more accurate than what was humanly expected, yet why did umpire accuracy take a huge fall from 2025 to 2026, while expected accuracy rose substantially? 
 
 ### Is the standard for MLB umpires too high?
 
-The dip in accuracy has to do with the complete rework of the strike zone prior to the 2026 MLB season, in which they introduced ABS (automated ball-strike system) to the league. Instead of the strike zone that was explained earlier, the new strike zone is as follows:  
+The dip in accuracy has to do with the complete rework of the strike zone prior to the 2026 MLB season, in which they introduced ABS (automated ball-strike system). Instead of the strike zone that was explained earlier, the new strike zone is as follows:  
 
 [mlb.com](https://www.mlb.com/news/abs-challenge-system-mlb-2026)  
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/0dd154c6-41b2-41cc-9dd6-05cb3e3cf539" />
@@ -92,7 +92,7 @@ The dip in accuracy has to do with the complete rework of the strike zone prior 
 - The height of the zone is now exactly 27% to 53.5% of the batter's height while they're in their stance
 - The length of the zone is now a 2D plane that sits in the middle of home plate (8.5" from front and back)
 
-It has been a quick overhaul of the strike zone, and not to mention that MLB just shrunk the "Umpire Buffer Zone" from 2" outside the zone to 0.75" outside and inside the zone at the start of the 2025 MLB season.  
+It has been a quick overhaul of the strike zone, and not to mention that MLB shrunk the "Umpire Buffer Zone" from 2" outside the zone to 0.75" outside and inside the zone at the start of the 2025 MLB season.  
 
 [nytimes.com](https://www.nytimes.com/athletic/6328105/2025/05/01/mlb-umpire-strike-zone-buffer-zone-change/)  
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b25c37ff-bfcf-4316-90f9-56a9a5370f3c" />
@@ -101,8 +101,7 @@ In order not to penalize umpires' accuracy on pitches very close to the edge of 
 
 So the dip in umpire accuracy is not from umpires getting worse; it is MLB rapidly changing rules, not letting umpires adjust, and creating a much more restrictive and different strike zone. To back up this statement, let's look at umpire consistency throughout the years.
 
-<img width="737" height="387" alt="image" src="https://github.com/user-attachments/assets/fe087a1a-e7d2-4248-bb84-fad90a550d58" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/fe087a1a-e7d2-4248-bb84-fad90a550d58" />
 
-As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. 
-
+As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. Additionally, 2025 saw the most accurate umpires ever in MLB history, and since accuracy has steadily improved over time, we should've expected another increase, hadn't it been for the ABS strike zone rework. Since there are so many factors at play, 2026 `Accuracy` cannot be compared to earlier years and should be isolated for further mining.
 
