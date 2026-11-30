@@ -1,6 +1,6 @@
 # Umpire Mining Results
 ## Strike Zone
-To take a look at umpire accuracy, we first need to know how an MLB strike zone operates.
+To take a look at umpire statistics, we first need to know how an MLB strike zone operates.
 
 [probaseballinsider.com](https://probaseballinsider.com/what-is-the-strike-zone-in-baseball/)  
 <img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/7ad649bc-8424-4996-8eaf-cec1870c8d84" />
