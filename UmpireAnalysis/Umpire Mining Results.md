@@ -74,6 +74,17 @@ In an average MLB game, there are about 150 pitches taken. In that case, the ave
 | 2025 | Nick Mahrley | 97.85 |
 | 2026 | Dan Merzel | 97.39 |
 
+### Clustering "types" of umpires
+<img width="1022" height="767" alt="image" src="https://github.com/user-attachments/assets/5710d989-32eb-45e0-9cca-b19f78089cca" />
+- K-means (k=3) on each umpire's average within-season z-scores for accuracy, consistency, run impact, and absolute favor, standardized again acorss umpires.
+- The three groups line up along a single quality dimension rather than forming distinct types. PCA agrees: the first component is overall performance and the second is home/away bias.
+- Home/away bias barely separates the clusters.
+- `Accuracy` and `Consistency` go together across umpires.
+- Good sign: there are many more above-average and/or average umpires than below-average umpires
+
+### Anomaly detection (
+
+
 ## Are Umpires Getting Better?
 The line graph below shows the average accuracy and expected accuracy for an umpire through the 2018-2026 seasons: 
 
@@ -105,3 +116,5 @@ So the dip in umpire accuracy is not from umpires getting worse; it is MLB rapid
 
 As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. Additionally, 2025 saw the most accurate umpires ever in MLB history, and since accuracy has steadily improved over time, we should've expected another increase, hadn't it been for the ABS strike zone rework. Since there are so many factors at play, 2026 `Accuracy` cannot be compared to earlier years and should be isolated for further mining.
 
+## Do Umpires Perform Better in the Postseason?
+<img width="1163" height="552" alt="image" src="https://github.com/user-attachments/assets/bf090dc7-9b72-4b48-b280-3ee823382c06" />
