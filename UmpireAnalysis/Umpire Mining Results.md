@@ -31,4 +31,13 @@ https://www.mlb.com/news/abs-challenge-system-mlb-2026
 - The height of the zone is now exactly 27% to 53.5% of the batter's height while they're in their stance
 - The length of the zone is now a 2D plane that sits in the middle of home plate (8.5" from front and back)
 
+It has been a quick overhaul of the strike zone, and not to mention that MLB just shrunk the "Umpire Buffer Zone" from 2" to 0.75"
+
+
+
+
+<img width="762" height="776" alt="image" src="https://github.com/user-attachments/assets/b25c37ff-bfcf-4316-90f9-56a9a5370f3c" />
+
+
+
 
