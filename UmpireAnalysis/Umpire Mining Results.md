@@ -2,41 +2,100 @@
 ## Strike Zone
 To take a look at umpire accuracy, we first need to know how an MLB strike zone operates.
 
-https://probaseballinsider.com/what-is-the-strike-zone-in-baseball/
-<img width="1024" height="530" alt="image" src="https://github.com/user-attachments/assets/7ad649bc-8424-4996-8eaf-cec1870c8d84" />
+[probaseballinsider.com](https://probaseballinsider.com/what-is-the-strike-zone-in-baseball/)  
+<img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/7ad649bc-8424-4996-8eaf-cec1870c8d84" />
 
 A strike should be called if the pitcher throws the ball and it hits any part of the yellow box, also known as the strike zone. A ball should be called if it lands anywhere outside the box. An umpire only has to call a ball or strike on "taken" pitches, which are pitches that the batter does not swing at. An umpire's accuracy measures the percent of balls and strike calls they make correctly.  
 
 The length, width, and height of the strike zone have changed drastically over the years, but for simplicity, we will focus on the 2025 strike zone. The width of the strike zone is 17 inches (the exact width of home plate) and has remained relatively the same throughout MLB history. The height of the strike zone is measured from just below the batter's kneecap to the midpoint between their belt and shoulders, while they are in a batting stance, so the top and bottom portions of the strike zone vary for each batter. The length of the strike zone is a 3D prism covering the entire home plate, and provided below is a game-live photo to help illustrate:  
-https://en.wikipedia.org/wiki/Strike_zone
+
+[en.wikipedia.org](https://en.wikipedia.org/wiki/Strike_zone)  
 <img width="500" height="376" alt="image" src="https://github.com/user-attachments/assets/bc6e695d-788b-4f63-b9bc-114423b66f79" />
 
 ## Accuracy and Expected Accuracy
 **Average Umpire Accuracy (2018-2026):** 93.6%  
 In an average MLB game, there are about 150 pitches taken. In that case, the average MLB umpire throughout the 2018-2026 seasons will correctly call about 140 pitches in a game. 
 
-The `Expected Accuracy` measurement will vary depending on the level of difficulty of the taken pitches. For example, a fastball down the middle is much easier to call than a breaking ball that hits the corner of the zone. This shows how well the umpire did with the difficulty of pitches compared to what the average umpire of the prior season would call.
+### Rankings
+**Top 10 Most Accurate Umpires**  
+(from 2018 to 2026, with at least 100 games)
+#### Regular Season 
+| Rank | Umpire | Accuracy |
+| :--- | :--: | :--- |
+| 1 | John Libka | 94.88 |
+| 2 | Pat Hoberg | 94.86 |
+| 3 | Alex Tosi | 94.85 |
+| 4 | Edwin Moscoso | 94.80 |
+| 5 | Jeremie Rehak | 94.71 |
+| 6 | Jansen Visconti | 94.69 |
+| 7 | Will Little | 94.65 |
+| 8 | Jeremy Riggs | 94.60 |
+| 9 | Nate Tomilson | 94.57 |
+| 10 | Junior Valentine | 94.50 |
+
+#### Postseason 
+| Rank | Umpire | Accuracy |
+| :--- | :---: | :--- |
+| 1 | Rob Drake | 98.27 |
+| 2 | Joe West | 97.54 |
+| 3 | Dan Merzel | 97.39 |
+| 4 | Pat Hoberg | 97.14 |
+| 5 | Nick Mahrley | 96.98 |
+| 6 | Nate Tomilson | 96.64 |
+| 7 | Brian Knight | 96.59 |
+| 8 | Ed Hickox | 95.83 | 
+| 9 | Chris Segal | 95.49 |
+| 10 | Lance Barksdale | 95.46 |
+
+**Most Accurate Umpires by Year**  
+(With at least 20 games, skipping regular season 2020 because of a shortened season due to COVID)
+#### Regular Season
+| Year | Umpire | Accuracy |
+| :--- | :--: | :--- |
+| 2018 | Will Little | 94.43 |
+| 2019 | Jansen Visconti | 95.16 |
+| 2021 | John Libka | 95.58 |
+| 2022 | Pat Hoberg | 95.61 |
+| 2023 | Quinn Wolcott | 95.95 |
+| 2024 | Derek Thomas | 95.75 |
+| 2025 | Edwin Jimenez | 96.11 |
+| 2026 | Jansen Visconti | 94.98 |
+
+#### Postseason 
+| Year | Umpire | Accuracy |
+| :--- | :--: | :--- |
+| 2018 | Joe West | 97.50 |
+| 2019 | Manny Gonzales | 96.35 |
+| 2020 | Pat Hoberg | 97.36 |
+| 2021 | Rob Drake | 98.27 |
+| 2022 | Pat Hoberg | 97.94 |
+| 2023 | Lance Barksdale | 99.22 |
+| 2024 | Tony Randazzo | 98.14 |
+| 2025 | Nick Mahrley | 97.85 |
+| 2026 | Dan Merzel | 97.39 |
 
 ### Are umpires getting more accurate each season?
-The picture below shows the average accuracy and expected accuracy for an umpire through the 2018-2026 season:
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1d5cc28b-a354-4fea-9a7f-f4eb678e115f" />
+The picture below shows the average accuracy and expected accuracy for an umpire through the 2018-2026 season: 
 
-As you can see, umpires have been getting relatively better each year, and their expected accuracy has also increased. However, why did umpire accuracy take a huge fall from 2025 to 2026, but expected accuracy rose substantially? 
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/1d5cc28b-a354-4fea-9a7f-f4eb678e115f" />
+
+The `Expected Accuracy` measurement will vary depending on the level of difficulty of the pitches taken. For example, a fastball down the middle is much easier to call than a breaking ball that hits the corner of the zone. This shows how well the umpire did with the difficulty of pitches compared to what the average umpire of the prior season would call.
+
+As you can see, umpires have been getting relatively better each year, and as a result, their expected accuracy has also increased. However, why did umpire accuracy take a huge fall from 2025 to 2026, but expected accuracy rose substantially? 
 
 This has to do with the complete rework of the strike zone prior to the 2026 MLB season, in which they introduced ABS (automated ball-strike system) to the league. Instead of the strike zone that was explained earlier, the new strike zone is as follows:  
-https://www.mlb.com/news/abs-challenge-system-mlb-2026
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/0dd154c6-41b2-41cc-9dd6-05cb3e3cf539" />
+
+[mlb.com](https://www.mlb.com/news/abs-challenge-system-mlb-2026)  
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/0dd154c6-41b2-41cc-9dd6-05cb3e3cf539" />
 
 - The width of the strike zone remains 17"
 - The height of the zone is now exactly 27% to 53.5% of the batter's height while they're in their stance
 - The length of the zone is now a 2D plane that sits in the middle of home plate (8.5" from front and back)
 
-It has been a quick overhaul of the strike zone, and not to mention that MLB just shrunk the "Umpire Buffer Zone" from 2" to 0.75"
+It has been a quick overhaul of the strike zone, and not to mention that MLB just shrunk the "Umpire Buffer Zone" from 2" outside the zone to 0.75" outside and inside the zone at the start of the 2025 MLB season.  
 
-
-
-
-<img width="762" height="776" alt="image" src="https://github.com/user-attachments/assets/b25c37ff-bfcf-4316-90f9-56a9a5370f3c" />
+[nytimes.com](https://www.nytimes.com/athletic/6328105/2025/05/01/mlb-umpire-strike-zone-buffer-zone-change/)  
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b25c37ff-bfcf-4316-90f9-56a9a5370f3c" />
 
 
 
