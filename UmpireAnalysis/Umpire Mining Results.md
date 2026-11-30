@@ -74,15 +74,18 @@ In an average MLB game, there are about 150 pitches taken. In that case, the ave
 | 2025 | Nick Mahrley | 97.85 |
 | 2026 | Dan Merzel | 97.39 |
 
-### Clustering "types" of umpires
-<img width="1022" height="767" alt="image" src="https://github.com/user-attachments/assets/5710d989-32eb-45e0-9cca-b19f78089cca" />
-- K-means (k=3) on each umpire's average within-season z-scores for accuracy, consistency, run impact, and absolute favor, standardized again acorss umpires.
-- The three groups line up along a single quality dimension rather than forming distinct types. PCA agrees: the first component is overall performance and the second is home/away bias.
-- Home/away bias barely separates the clusters.
-- `Accuracy` and `Consistency` go together across umpires.
-- Good sign: there are many more above-average and/or average umpires than below-average umpires
+### What makes a game an anomaly?
+<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/5d57830e-420a-4c31-8568-3f45473e029c" />
 
-### Anomaly detection (
+
+### Clustering "types" of umpires
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/5710d989-32eb-45e0-9cca-b19f78089cca" />
+
+- K-means (k=3) on each umpire's average within-season z-scores for accuracy, consistency, run impact, and absolute favor, standardized again across umpires.  
+- The three groups line up along a single quality dimension rather than forming distinct types. PCA agrees: the first component is overall performance and the second is home/away bias.  
+- Home/away bias barely separates the clusters.  
+- `Accuracy` and `Consistency` go together across umpires.  
+- Good sign: there are many more above-average and/or average umpires than below-average umpires  
 
 
 ## Are Umpires Getting Better?
