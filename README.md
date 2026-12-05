@@ -13,6 +13,8 @@ The `UmpireAnalysis` folder focuses on every umpire's calling quality, accuracy,
 - Do umpires demonstrate bias towards home teams?
 - Has the expectation of correct calls for umpires gotten higher? (Is MLB expecting too much from their umpires?)
 
+Make sure to download `umpire_data.csv` in order to run the `umpire_analysis.ipynb` file.
+
 ## Stadium Analysis  
 The `StadiumAnalysis` folder focuses on every team/stadiums umpire quality during the 2018-2026 seasons and compares it to the rest of the league. The following bullets are some mining questions that will be answered:
 - Which team performed best and worst behind each umpire at home plate?
