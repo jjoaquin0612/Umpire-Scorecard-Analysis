@@ -75,7 +75,7 @@ In an average MLB game, there are about 150 pitches taken. In that case, the ave
 | 2026 | Dan Merzel | 97.39 |
 
 ### Consistency Rankings
-**Average Umpire Consistency (2018-2026):** 93.5%
+**Average Umpire Consistency (2018-2026):** 93.5%  
 `Consistency` measures how reliably an umpire applies their own established strike zone throughout a game, regardless of whether that zone matches the official rulebook. In most cases, `Consistency` and `Accuracy` move together; however, they measure different things and will differ.
 
 **Top 10 Most Consistent Umpires**  
