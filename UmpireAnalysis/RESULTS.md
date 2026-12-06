@@ -5,18 +5,18 @@ To take a look at umpire statistics, we first need to know how an MLB strike zon
 [probaseballinsider.com](https://probaseballinsider.com/what-is-the-strike-zone-in-baseball/)  
 <img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/7ad649bc-8424-4996-8eaf-cec1870c8d84" />
 
-A strike should be called if the pitcher throws the ball and it hits any part of the yellow box, also known as the strike zone. A ball should be called if it lands anywhere outside the box. An umpire only has to call a ball or strike on "taken" pitches, which are pitches that the batter does not swing at. An umpire's accuracy measures the percent of balls and strike calls they make correctly.  
+A strike should be called if the pitcher throws the ball and it hits any part of the yellow box, also known as the strike zone. A ball should be called if it lands anywhere outside the box. An umpire only has to call a ball or strike on "taken" pitches, which are pitches that the batter does not swing at. An umpire's accuracy measures the percent of balls and strikes they call correctly.  
 
 The length, width, and height of the strike zone have changed drastically over the years, but for simplicity, we will focus on the 2025 strike zone. The width of the strike zone is 17 inches (the exact width of home plate) and has remained relatively the same throughout MLB history. The height of the strike zone is measured from just below the batter's kneecap to the midpoint between their belt and shoulders, while they are in a batting stance, so the top and bottom portions of the strike zone vary for each batter. The length of the strike zone is a 3D prism covering the entire home plate, and provided below is a game-live photo to help illustrate:  
 
 [en.wikipedia.org](https://en.wikipedia.org/wiki/Strike_zone)  
 <img width="500" height="376" alt="image" src="https://github.com/user-attachments/assets/bc6e695d-788b-4f63-b9bc-114423b66f79" />
 
-## Accuracy
+## Accuracy and Consistency
+### Accuracy Rankings
 **Average Umpire Accuracy (2018-2026):** 93.6%  
 In an average MLB game, there are about 150 pitches taken. In that case, the average MLB umpire throughout the 2018-2026 seasons will correctly call about 140 pitches in a game. 
 
-### Rankings
 **Top 10 Most Accurate Umpires**  
 (from 2018 to 2026, with at least 100 games)
 #### Regular Season 
@@ -48,7 +48,7 @@ In an average MLB game, there are about 150 pitches taken. In that case, the ave
 | 10 | Lance Barksdale | 95.46 |
 
 **Most Accurate Umpires by Year**  
-(With at least 20 games, skipping regular season 2020 because of a shortened season due to COVID)
+(With at least 20 games, skipping the 2020 regular season because of a shortened season due to COVID)
 #### Regular Season
 | Year | Umpire | Accuracy |
 | :--- | :--: | :--- |
@@ -74,18 +74,58 @@ In an average MLB game, there are about 150 pitches taken. In that case, the ave
 | 2025 | Nick Mahrley | 97.85 |
 | 2026 | Dan Merzel | 97.39 |
 
+### Consistency Rankings
+**Average Umpire Consistency (2018-2026):** 93.5%
+`Consistency` measures how reliably an umpire applies their own established strike zone throughout a game, regardless of whether that zone matches the official rulebook. In most cases, `Consistency` and `Accuracy` move together; however, they measure different things and will differ.
+
+**Top 10 Most Consistent Umpires**  
+(from 2018 to 2026, with at least 100 games)
+#### Regular Season 
+| Rank | Umpire | Accuracy |
+| :--- | :--: | :--- |
+| 1 | Paul Clemons | 94.30 |
+| 2 | Pat Hoberg | 94.24 |
+| 3 | Junior Valentine | 94.19 |
+| 4 | Alex Tosi | 94.11 |
+| 5 | John Libka | 94.05 |
+| 6 | Shane Livensparger| 94.04 |
+| 7 | Quinn Wolcott | 94.04 |
+| 8 | Edwin Moscoso | 94.02 |
+| 9 | Alan Porter | 93.99 |
+| 10 | Dan Merzel | 93.99 |
+
+#### Postseason 
+| Rank | Umpire | Accuracy |
+| :--- | :---: | :--- |
+| 1 | Ryan Additon | 96.24 |
+| 2 | Alex MacKay | 96.23 |
+| 3 | Junior Valentine | 96.05 |
+| 4 | Rob Drake | 95.95 |
+| 5 | Lance Barksdale | 96.68 |
+| 6 | Brian Knight | 95.33 |
+| 7 | Pat Hoberg | 95.27 |
+| 8 | Tony Randazzo | 95.13 | 
+| 9 | Nic Lentz | 94.98 |
+| 10 | Jordan Baker | 94.95 |
+
+### Clustering "types" of umpires
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/6e794033-d289-4054-90bc-9413a30317b8" />
+
+In this graph, all 92 umpires who were behind home plate during at least 100 games from 2018-2026 are ranked by their `Consistency` and `Accuracy` z-scores.
+- The red dots represent below-average umpires (19 umpires in total)  
+- The gray dots represent average umpires (49 umpires in total)
+- The blue dots represent above-average umpires (24 umpires in total)
+
+The further to the right a dot is, the more accurate it is; the higher up the dot is, the more consistent it is. This graph also shows a correlation between accuracy and consistency: as one increases, the other tends to increase as well. The only labeled umpires are the extreme highs and lows of the dataset; if all dots had umpire names, it would get extremely messy.
+
+
+
 ### What makes a game an anomaly?
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/5d57830e-420a-4c31-8568-3f45473e029c" />
 
 
-### Clustering "types" of umpires
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/5710d989-32eb-45e0-9cca-b19f78089cca" />
 
-- K-means (k=3) on each umpire's average within-season z-scores for accuracy, consistency, run impact, and absolute favor, standardized again across umpires.  
-- The three groups line up along a single quality dimension rather than forming distinct types. PCA agrees: the first component is overall performance and the second is home/away bias.  
-- Home/away bias barely separates the clusters.  
-- `Accuracy` and `Consistency` go together across umpires.  
-- Good sign: there are many more above-average and/or average umpires than below-average umpires  
+
 
 
 ## Are Umpires Getting Better?
