@@ -122,7 +122,7 @@ The further to the right a dot is, the more accurate it is; the higher up the do
 ### What makes a game an anomaly?
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/5d57830e-420a-4c31-8568-3f45473e029c" />
 
-A game is an amomaly when it is an unsually poor outlier on at least two of the four metrics: `Accuracy`, `Consistency`, `Total Run Impact`, and `Favor`. Unusually _good_ games aren't flagged, so it tracks only unusually _bad_ games. The axes on the graph are `Total Run Impact` and `Accuracy` z-scores because those two metrics drove most anomalies, which is why you see a couple other red dots in the gray zone.
+A game is an amomaly when it is an unsually poor outlier on at least two of the four metrics: `Accuracy`, `Consistency`, `Total Run Impact`, and `Favor`. Unusually _good_ games aren't flagged, so it tracks only unusually _bad_ games. The axes on the graph are `Total Run Impact` and `Accuracy` z-scores because those two metrics drove most anomalies, which is why you see a couple of other red dots in the gray zone.
 
 Needing two flagged metrics instead of one to be considered an anomaly game was important because having two flags means only 242 (1.2%) of games were flagged on two metrics, while 1,116 games were flagged on one metric, which would be way too high.   
 
@@ -158,5 +158,10 @@ So the dip in umpire accuracy is not from umpires getting worse; it is MLB rapid
 
 As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. Additionally, 2025 saw the most accurate umpires ever in MLB history, and since accuracy has steadily improved over time, we should've expected another increase, hadn't it been for the ABS strike zone rework. Since there are so many factors at play, 2026 `Accuracy` cannot be compared to earlier years and should be isolated for further mining.
 
-## Do Umpires Perform Better in the Postseason?
-<img width="1163" height="552" alt="image" src="https://github.com/user-attachments/assets/bf090dc7-9b72-4b48-b280-3ee823382c06" />
+## Umpire Performance and Favor
+### Do umpires perform better in the Postseason?
+MLB selects its postseason umpires by a combination of regular-season performance, strike-zone accuracy, rulebook mastery, situation management, and playoff experience. In summary, they select the best of the best, so umpires should perform better in the postseason if better umpires are constantly in rotation.  
+
+<img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/bf090dc7-9b72-4b48-b280-3ee823382c06" />
+
+According to the density plot, both regular-season and postseason curves are bell-shaped and centered around 93.5% to 94%. As stated before, a typical umpire gets about 94% of their calls right, so both curves peak around the league average- predictable. However, the postseason curve sits slightly to the right, meaning postseason games have slightly higher accuracy. Additionally, the base of the postseason curve is a bit narrower, so postseason games vary a little less. On the negative side, both curves have a longer tail on the left, which means a few games have much lower accuracy than much higher ones during both season. Overall, postseason umpires are consistently better than regular season umpires.
