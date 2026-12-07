@@ -16,7 +16,7 @@ Make sure to download `umpire_data.csv` in order to run the `umpire_analysis.ipy
 
 ## Stadium Analysis  
 The `StadiumAnalysis` folder focuses on every team/stadiums umpire quality during the 2018-2026 seasons and compares it to the rest of the league. The following bullets are some mining questions that will be answered:
-- Which team performed best and worst behind each umpire at home plate?
+- Which team performs best/worst with a certain umpire behind home plate?
 - Which teams/stadiums consistently get good/bad umpire results?
 - Which teams have the most umpire bias?
   
