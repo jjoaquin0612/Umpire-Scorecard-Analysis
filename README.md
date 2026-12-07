@@ -9,8 +9,7 @@ Each folder represents a different analysis I conducted on the dataset. I recomm
 ## Umpire Analysis  
 The `UmpireAnalysis` folder focuses on every umpire's calling quality, accuracy, and consistency relative to their calculated expectations during the 2018-2026 seasons. The following bullets are other mining questions that will be answered within this folder:
 - Are umpires performing better in the Postseason?
-- Are umpires getting better each season?
-- Do umpires demonstrate bias towards home teams?
+- Are umpires getting better each season?  
 - Has the expectation of correct calls for umpires gotten higher? (Is MLB expecting too much from their umpires?)
 
 Make sure to download `umpire_data.csv` in order to run the `umpire_analysis.ipynb` file.
