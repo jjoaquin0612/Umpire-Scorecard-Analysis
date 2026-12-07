@@ -111,7 +111,7 @@ In an average MLB game, there are about 150 pitches taken. In that case, the ave
 ### Clustering "types" of umpires
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/6e794033-d289-4054-90bc-9413a30317b8" />
 
-In this graph, all 92 umpires who were behind home plate during at least 100 games from 2018-2026 are ranked by their `Consistency` and `Accuracy` z-scores.
+In this graph, all 92 umpires who were behind home plate for at least 100 games from 2018-2026 are ranked by their `Consistency` and `Accuracy` z-scores.
 - The red dots represent below-average umpires (19 umpires in total)  
 - The gray dots represent average umpires (49 umpires in total)
 - The blue dots represent above-average umpires (24 umpires in total)
@@ -119,13 +119,12 @@ In this graph, all 92 umpires who were behind home plate during at least 100 gam
 The further to the right a dot is, the more accurate it is; the higher up the dot is, the more consistent it is. This graph also shows a correlation between accuracy and consistency: as one increases, the other tends to increase as well. The only labeled umpires are the extreme highs and lows of the dataset; if all dots had umpire names, it would get extremely messy.
 
 
-
 ### What makes a game an anomaly?
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/5d57830e-420a-4c31-8568-3f45473e029c" />
 
+A game is an amomaly when it is an unsually poor outlier on at least two of the four metrics: `Accuracy`, `Consistency`, `Total Run Impact`, and `Favor`. Unusually _good_ games aren't flagged, so it tracks only unusually _bad_ games. The axes on the graph are `Total Run Impact` and `Accuracy` z-scores because those two metrics drove most anomalies, which is why you see a couple other red dots in the gray zone.
 
-
-
+Needing two flagged metrics instead of one to be considered an anomaly game was important because having two flags means only 242 (1.2%) of games were flagged on two metrics, while 1,116 games were flagged on one metric, which would be way too high.   
 
 
 ## Are Umpires Getting Better?
