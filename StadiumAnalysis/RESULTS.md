@@ -1,5 +1,6 @@
 # Stadium Mining Results
 #### Notes
+- `stadium_analysis.ipynb` needs `dataFull.csv` to run
 - The original dataset didn't include a `Stadium_Played` column, so we added it by mapping the `Home` team column to its corresponding MLB stadium  
 - `stadium_analysis.ipynb` created `umpire_data.csv` which was used for `UmpireAnalysis`  
 - `stadium_report.csv` holds all of the best/worst umpires at each stadium along with the umpire that has been behind home plate the most
