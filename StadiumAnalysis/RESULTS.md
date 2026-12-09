@@ -863,3 +863,5 @@ Since any team can challenge a pitch in a game regardless of whether they're hom
 
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/b8c4a25c-6bc0-42b1-bf51-4d9f51c653fc" />
 
+Like the umpire anomaly analysis in the `UmpireAnalysis` folder, this chart tracks how many of those anomaly games happened at certain stadiums. The two stadiums with the highest share of anomaly games are stadiums that were either relocated to or from. It is funny to note that Globe Life Park in Arlington, home of the Texas Rangers for 26 years until the end of the 2019 season, relocated due to complaints of the brutal summer heat and no shade from the sun.
+
