@@ -1,0 +1,33 @@
+Stadium_Played,Games,Avg_Accuracy,Home_Favor,Games_2026,Avg_Challenges,Challenges_per_100_pitches,Most_Games_Umpire,Most_Games_Count,Best_Umpire,Best_z,Worst_Umpire,Worst_z
+American Family Field,697,93.52,0.05,86.0,4.42,2.77,Chris Segal,14,Nic Lentz,0.94,Malachi Moore,-0.9
+Angel Stadium,673,93.52,0.01,80.0,4.03,2.68,Cory Blaser,13,Alan Porter,1.04,Laz Diaz,-1.07
+Busch Stadium,679,93.62,0.0,81.0,3.8,2.44,Jansen Visconti,13,Mark Ripperger,1.05,Jerry Meals,-1.1
+Chase Field,682,93.41,0.05,81.0,3.96,2.6,Doug Eddings,16,Jeremy Riggs,1.03,Andy Fletcher,-1.47
+Citi Field,681,93.37,0.1,81.0,4.41,2.83,Nic Lentz,14,Jansen Visconti,0.63,Rob Drake,-1.28
+Citizens Bank Park,695,93.8,0.02,81.0,4.41,2.89,Sean Barber,17,Quinn Wolcott,1.17,Brock Ballou,-1.15
+Comerica Park,673,93.87,0.0,81.0,4.22,2.8,Adam Beck,12,Nestor Ceja,0.97,Laz Diaz,-0.87
+Coors Field,677,93.39,0.04,81.0,4.58,3.22,Adam Hamari,23,Will Little,0.88,Mike Estabrook,-1.43
+Daikan Park,719,93.91,0.01,83.0,4.71,3.03,Stu Scheurwater,15,John Libka,1.02,CB Bucknor,-1.59
+Dodger Stadium,725,93.5,0.03,84.0,4.36,2.9,Dan Bellino,16,Nestor Ceja,1.14,Carlos Torres,-1.3
+Fenway Park,682,93.95,0.03,81.0,3.88,2.66,Laz Diaz,13,Adam Beck,1.25,Laz Diaz,-0.71
+Globe Life Field,519,93.65,0.03,81.0,3.64,2.53,Bill Miller,12,John Libka,0.81,Rob Drake,-1.62
+Globe Life Park in Arlington,162,92.35,0.01,,,,Alan Porter,5,Bill Miller,-0.11,Todd Tichenor,-0.52
+Great American Ballpark,668,93.54,-0.04,81.0,4.37,2.66,Brian O'Nora,12,Chris Segal,0.93,CB Bucknor,-1.37
+Kauffman Stadium,675,93.87,-0.03,81.0,4.38,2.8,Sean Barber,13,Nate Tomlinson,1.0,Ed Hickox,-1.41
+LoanDepot Park,675,93.72,-0.04,81.0,4.43,2.93,Jansen Visconti,15,Alan Porter,1.65,Joe West,-1.03
+Nationals Park,682,93.61,-0.06,81.0,4.14,2.65,Chris Segal,14,Mike Estabrook,0.83,Andy Fletcher,-1.03
+Oakland Coliseum,516,93.31,-0.04,,,,Brian Knight,14,John Libka,1.46,Hunter Wendelstedt,-1.21
+Oracle Park,677,93.31,0.02,81.0,4.53,2.93,Quinn Wolcott,14,John Libka,0.91,Emil Jimenez,-1.44
+Oriole Park,678,93.9,-0.01,81.0,4.04,2.64,Ryan Additon,14,Junior Valentine,1.31,Lance Barrett,-0.89
+PNC Park,675,93.52,0.04,81.0,4.26,2.76,Jansen Visconti,18,Will Little,1.25,Ted Barrett,-1.82
+Petco Park,685,93.18,0.02,85.0,4.58,3.0,Mark Ripperger,21,Will Little,1.12,Hunter Wendelstedt,-1.79
+Progressive Field,694,93.81,0.04,87.0,4.56,2.92,Chad Fairchild,15,Ben May,1.04,John Tumpane,-0.93
+Rate Field,676,93.82,-0.0,83.0,4.9,3.11,Dan Bellino,19,Alan Porter,0.74,Brian O'Nora,-1.23
+Rogers Centre / Skydome,684,93.48,0.08,81.0,4.11,2.73,Erich Bacchus,13,Alex Tosi,1.11,Lance Barrett,-1.09
+Sutter Health Park,161,93.48,0.02,81.0,4.88,3.07,Brian Walsh,4,,,,
+T-Mobile Park,677,93.4,0.09,81.0,4.16,2.85,Tripp Gibson,18,Jansen Visconti,0.63,James Hoye,-1.26
+Target Field,678,93.69,0.03,81.0,5.12,3.32,Jeremie Rehak,15,Alan Porter,1.4,Joe West,-1.0
+Tropicana Field,703,93.72,-0.05,89.0,4.18,2.96,Vic Carapazza,18,Jeff Nelson,0.96,Paul Nauert,-1.23
+Truist Park,702,93.8,0.09,86.0,4.03,2.78,Carlos Torres,16,Ryan Blakney,1.14,CB Bucknor,-0.9
+Wrigley Field,680,93.56,0.04,80.0,4.53,2.79,Bruce Dreckman,15,Todd Tichenor,0.89,Brian O'Nora,-1.02
+Yankee Stadium,703,93.47,0.12,83.0,4.86,3.12,Carlos Torres,15,Tripp Gibson,1.27,Laz Diaz,-1.13
