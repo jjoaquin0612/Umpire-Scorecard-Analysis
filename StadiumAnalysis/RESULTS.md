@@ -846,7 +846,11 @@ Below you will find all 30 MLB teams, their stadium names and how many games hav
 | Vic Carapazza | 8 | -0.62 |
 
 ## Which Teams Do Umpires Favor More?
-<img width="651" height="732" alt="image" src="https://github.com/user-attachments/assets/87c6d325-4763-48d8-a5d5-c73076dadc9a" />
+Umpire favor measures how much an umpire's missed ball or strike calls tilted run expectancy toward one team over the other. The `Favor (Home)` column in `dataFull.csv` represents umpire favor, where a positive number means the umpire favored the home team and a negative number means the umpire favored the away team.  
 
+<img width="450" height="550" alt="image" src="https://github.com/user-attachments/assets/87c6d325-4763-48d8-a5d5-c73076dadc9a" />
 
+This chart shows each stadium's umpire favor from 2018 to 2026. Stadiums with a blue bar have a positive `Favor (Home)`, meaning umpires have tended to favor the home team. Stadiums with a red bar have a negative `Favor (Home)`, meaning umpires have tended to favor the away team. You can see that there is a huge difference between the most and least favorable teams, which are the Yankees at the top and the Nationals at the bottom.
+
+## Which Stadiums Have The Most Challenges?
 
