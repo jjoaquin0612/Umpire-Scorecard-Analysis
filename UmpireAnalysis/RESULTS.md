@@ -156,10 +156,9 @@ So the dip in umpire accuracy is not from umpires getting worse; it is MLB rapid
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/fe087a1a-e7d2-4248-bb84-fad90a550d58" />
 
-As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. Additionally, 2025 saw the most accurate umpires ever in MLB history, and since accuracy has steadily improved over time, we should've expected another increase, hadn't it been for the ABS strike zone rework. Since there are so many factors at play, 2026 `Accuracy` cannot be compared to earlier years and should be isolated for further mining.
+As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. Additionally, 2025 saw the most accurate umpires ever in MLB history, and since accuracy has steadily improved over time, we should've expected another increase, had it not been for the ABS strike zone rework. Since there are so many factors at play, 2026 `Accuracy` cannot be compared to earlier years and should be isolated for further mining.
 
-## Umpire Performance and Favor
-### Do umpires perform better in the Postseason?
+## Do Umpires Perform Better in the Postseason?
 MLB selects its postseason umpires by a combination of regular-season performance, strike-zone accuracy, rulebook mastery, situation management, and playoff experience. In summary, they select the best of the best, so umpires should perform better in the postseason if better umpires are constantly in rotation.  
 
 <img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/bf090dc7-9b72-4b48-b280-3ee823382c06" />
