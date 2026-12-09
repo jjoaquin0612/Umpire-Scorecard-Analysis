@@ -852,7 +852,11 @@ Umpire favor measures how much an umpire's missed ball or strike calls tilted ru
 
 This chart shows each stadium's umpire favor from 2018 to 2026. Stadiums with a blue bar have a positive `Favor (Home)`, meaning umpires have tended to favor the home team. Stadiums with a red bar have a negative `Favor (Home)`, meaning umpires have tended to favor the away team. You can see there's a huge difference between the most and least favorable teams, which are the Yankees at the top and the Nationals at the bottom.
 
-## Which Stadiums Have The Most Challenges?
+## Which Stadiums Have the Most Challenges?
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/20731c40-0096-4e27-ad32-b77362b5602e" />
+
+## Which Stadiums Have the Most Anomalous Games?
+
+<img width="1237" height="497" alt="image" src="https://github.com/user-attachments/assets/b8c4a25c-6bc0-42b1-bf51-4d9f51c653fc" />
 
