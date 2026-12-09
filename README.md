@@ -18,7 +18,7 @@ Make sure to download `umpire_data.csv` in order to run the `umpire_analysis.ipy
 The `StadiumAnalysis` folder focuses on umpire quality by team and stadium during the 2018-2026 seasons and compares it to the rest of the league. The following bullets are some mining questions that will be answered:
 - Which teams/stadiums consistently get good/bad umpire results?
 - Which teams do umpires favor more?
-- Which teams challenge umpires the most? Which are the most successful? (2026 data only)
+- Which stadiums have the most challenges? (2026 data only)
   
 ## ABS Analysis  
 The `ABSanalysis` folder will focus on just the 2026 season (the only season where ABS existed) to examine the newly added 'Automated Ball-Strike System' (ABS) and its effect on umpire calling quality. The questions that will be answered are the following:
