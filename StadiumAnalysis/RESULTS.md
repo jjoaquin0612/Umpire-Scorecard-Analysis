@@ -5,7 +5,7 @@
 - `stadium_report.csv` holds all of the best/worst umpires at each stadium along with the umpire that has been behind home plate the most
 - `stadium_averages` holds the averages of a select few metrics for umpires across all MLB stadiums  
 
-Every MLB team has its own stadium, but some have either changed names or relocated. To fix this, we'll label them by their current name (2026), regardless of what they were called previously. However, if a team/stadium relocated, a cutoff date handles the switch from one stadium to another, and both will have separate data. Thankfully, only two relocations have happened from 2018 to 2026: the Texas Rangers and the Athletics.   
+Every MLB team has its own stadium, but some have either changed names or relocated. To fix this, we'll label them by their current name (2026), regardless of what they were called previously. However, if a team/stadium relocated, a cutoff date handles the switch, and both will have separate data. Thankfully, only two relocations have happened from 2018 to 2026: the Texas Rangers and the Athletics.   
 
 Below you will find all 30 MLB teams, their stadium names and how many games have been played there, the top 5 top/bottom umpires ranked by `AAE_z` (accuracy above expected, z-score), the umpire who has umpired the most games behind home plate, and the averages of `Accuracy Above Expected` (AAE), `Consistency`, `Favor (Home)`, and `Num. Challenged` (challenges per game).  
 
@@ -844,3 +844,6 @@ Below you will find all 30 MLB teams, their stadium names and how many games hav
 | Larry Vanover | 13 | -0.76 |
 | Bill Miller | 6 | -0.70 |
 | Vic Carapazza | 8 | -0.62 |
+
+## Which Teams Have The Most Umpire Bias?
+
