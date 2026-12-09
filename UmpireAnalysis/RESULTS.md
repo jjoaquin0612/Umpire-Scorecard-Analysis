@@ -122,7 +122,7 @@ The further to the right a dot is, the more accurate it is; the higher up the do
 ### What makes a game an anomaly?
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/5d57830e-420a-4c31-8568-3f45473e029c" />
 
-A game is an amomaly when it is an unsually poor outlier on at least two of the four metrics: `Accuracy`, `Consistency`, `Total Run Impact`, and `Favor`. Unusually _good_ games aren't flagged, so it tracks only unusually _bad_ games. The axes on the graph are `Total Run Impact` and `Accuracy` z-scores because those two metrics drove most anomalies, which is why you see a couple of other red dots in the gray zone.
+A game is an anomaly when it is an unusually poor outlier on at least two of the four metrics: `Accuracy`, `Consistency`, `Total Run Impact`, and `Favor`. Unusually _good_ games aren't flagged, so it tracks only unusually _bad_ games. The axes on the graph are `Total Run Impact` and `Accuracy` z-scores because those two metrics drove most anomalies, which is why you see a couple of other red dots in the gray zone.
 
 Needing two flagged metrics instead of one to be considered an anomaly game was important because having two flags means only 242 (1.2%) of games were flagged on two metrics, while 1,116 games were flagged on one metric, which would be way too high.   
 
@@ -145,7 +145,7 @@ The dip in accuracy has to do with the complete rework of the strike zone prior 
 - The height of the zone is now exactly 27% to 53.5% of the batter's height while they're in their stance
 - The length of the zone is now a 2D plane that sits in the middle of home plate (8.5" from front and back)
 
-It has been a quick overhaul of the strike zone, and not to mention that MLB shrunk the "Umpire Buffer Zone" from 2" outside the zone to 0.75" outside and inside the zone at the start of the 2025 MLB season.  
+It has been a quick overhaul of the strike zone, not to mention that MLB shrunk the "Umpire Buffer Zone" from 2" outside the zone to 0.75" outside and inside the zone at the start of the 2025 MLB season.  
 
 [nytimes.com](https://www.nytimes.com/athletic/6328105/2025/05/01/mlb-umpire-strike-zone-buffer-zone-change/)  
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b25c37ff-bfcf-4316-90f9-56a9a5370f3c" />
@@ -156,7 +156,7 @@ So the dip in umpire accuracy is not from umpires getting worse; it is MLB rapid
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/fe087a1a-e7d2-4248-bb84-fad90a550d58" />
 
-As you can see in the `Consistency` column, it is the highest it's been since 2018. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. Additionally, 2025 saw the most accurate umpires ever in MLB history, and since accuracy has steadily improved over time, we should've expected another increase, had it not been for the ABS strike zone rework. Since there are so many factors at play, 2026 `Accuracy` cannot be compared to earlier years and should be isolated for further mining.
+As you can see in the `Consistency` column, it's the highest it has ever been. This means that umpires are staying consistent with their own strike zones, not the ABS strike zone. Additionally, 2025 saw the most accurate umpires ever in MLB history, and since accuracy has steadily improved over time, we should've expected another increase, had it not been for the ABS strike zone rework. Since there are so many factors at play, 2026 `Accuracy` cannot be compared to earlier years and should be isolated for further mining.
 
 ## Do Umpires Perform Better in the Postseason?
 MLB selects its postseason umpires by a combination of regular-season performance, strike-zone accuracy, rulebook mastery, situation management, and playoff experience. In summary, they select the best of the best, so umpires should perform better in the postseason if better umpires are constantly in rotation.  
