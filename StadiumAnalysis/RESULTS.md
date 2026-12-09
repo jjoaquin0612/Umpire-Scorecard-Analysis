@@ -845,5 +845,8 @@ Below you will find all 30 MLB teams, their stadium names and how many games hav
 | Bill Miller | 6 | -0.70 |
 | Vic Carapazza | 8 | -0.62 |
 
-## Which Teams Have The Most Umpire Bias?
+## Which Teams Do Umpires Favor More?
+<img width="651" height="732" alt="image" src="https://github.com/user-attachments/assets/87c6d325-4763-48d8-a5d5-c73076dadc9a" />
+
+
 
