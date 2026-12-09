@@ -863,5 +863,11 @@ Since any team can challenge a pitch in a game regardless of whether they're hom
 
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/b8c4a25c-6bc0-42b1-bf51-4d9f51c653fc" />
 
-Like the umpire anomaly analysis in the `UmpireAnalysis` folder, this chart tracks how many of those anomaly games happened at certain stadiums. The two stadiums with the highest share of anomaly games are stadiums that were either relocated to or from. It is funny to note that Globe Life Park in Arlington, home of the Texas Rangers for 26 years until the end of the 2019 season, relocated due to complaints of the brutal summer heat and no shade from the sun.
+Like the umpire anomaly analysis in the `UmpireAnalysis` folder, this chart tracks how many of those anomaly games happened at certain stadiums. The two stadiums with the highest share of anomaly games are stadiums that were either relocated to or from. It's funny to note that Globe Life Park in Arlington, home of the Texas Rangers for 26 years until the end of the 2019 season, relocated due to complaints of brutal summer heat and no shade from the sun. This could result in poor umpire output and a fair share of anomaly games.
 
+For the rest of the stadiums high on the anomaly list, there are lots of complaints about poor visibility from home plate as a result of a stadium's batter's eye. A batter's eye helps the batter (or an umpire) see the baseball come in from the pitcher's hand by constructing a large, dark, and non-reflective surface in the outside part of center field, in line with home plate and the mound. Below is an example of what a batter's eye from home plate would look like:
+
+[sportsfield.com](https://www.sportsfield.com/products/baseball-softball-equipment/batters-eye/])  
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/d01ad24d-f99f-4369-85e9-82a4720efd31" />
+
+If a stadium has a poorly designed batter's eye, it is extremely tough for a batter and an umpire to see a ball thrown by a pitcher since the ball is tiny, white, and can easily blend into an object in the background. It is no coincidence that the stadiums with the highest number of anomalous games have issues with visibility from home plate.
